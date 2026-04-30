@@ -1,2 +1,24 @@
 -- bootstrap lazy.nvim, LazyVim and your plugins
 require("config.lazy")
+
+--- --- Autocommands ---
+--- snacks.explorer  BufEnter
+--- *<Lua 562: ~/.local/share/nvim/lazy/snacks.nvim/lua/snacks/explorer/init.lua:33>
+--- MiniDiff  BufEnter
+--- *<Lua 605: vim/_editor.lua:0> [Enable diff]
+--- BufEnter
+--- *<Lua 636: ~/.local/share/nvim/lazy/bufferline.nvim/lua/bufferline.lua:141>
+--- trouble.main  BufEnter
+--- *<Lua 34: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+--- trouble.section.lsp.document_symbols.1  BufEnter
+--- *<Lua 754: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/section.lua:148>
+--- lualine  BufEnter
+--- *lua require'lualine.components.branch.git_branch'.find_git_dir()
+--- lualine_stl_refresh  BufEnter
+--- *call v:lua.require'lualine'.refresh({'kind': 'window', 'place': ['statusline'], 'trigger': 'autocmd'})
+--- lazyvim_root_cache  BufEnter
+--- *<Lua 843: ~/.local/share/nvim/lazy/LazyVim/lua/lazyvim/util/root.lua:165>
+--- wk  BufEnter
+--- *<Lua 872: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:145>
+--- BufEnter
+--- *<Lua 910: ~/.local/share/nvim/lazy/blink.cmp/lua/blink/cmp/sources/buffer/recency.lua:13> [Track buffer recency when entering a buffer]
